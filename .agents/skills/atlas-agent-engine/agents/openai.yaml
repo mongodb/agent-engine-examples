@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atlas Agent Engine"
+  short_description: "Build, run, debug, and deploy Atlas Agent Engine agents"
+  default_prompt: "Use $atlas-agent-engine to build, run, debug, or deploy an Atlas Agent Engine agent in this repo."
